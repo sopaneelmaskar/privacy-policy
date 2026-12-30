@@ -53,7 +53,7 @@
       <li>Camera images and sensor readings are analysed on your phone. We do not receive them.</li>
       <li>There are no accounts, analytics or crash reporting.</li>
       <li>The app shows ads from Google AdMob in Settings, never on the driving screen. Google receives device and usage information to show and measure ads, and uses it for personalised ads only if you allow tracking.</li>
-      <li>Apart from ads, the only information the app sends on its own is an approximate location, rounded to about 1 km, used to fetch local weather.</li>
+      <li>Apart from ads, the app sends nothing from your phone on its own. Versions before 1.1.2 also send an approximate location to fetch local weather.</li>
       <li>Optional recordings are off by default, stay on your phone, and leave it only if you share them yourself.</li>
     </ul>
   </div>
@@ -63,9 +63,8 @@
   <p>Images are saved only if you turn on one of the recording options described below.</p>
 
   <h2>Location</h2>
-  <p>With your permission, the app reads your location while it is open. Your speed is used on the phone to decide when warnings should be given.</p>
-  <p>To adjust visibility advisories for local weather, the app sends your location, rounded to about 1 km, to the weather service of <a href="https://api.met.no/">MET Norway</a>, the Norwegian Meteorological Institute. As with any internet request, MET Norway receives your device’s IP address, and it keeps both in its server logs in Norway. These requests carry the app’s name and version, but no name, account or device identifier of yours. See <a href="https://www.met.no/en/About-us/privacy">MET Norway’s privacy policy</a>.</p>
-  <p>Versions of the app before 1.1.2 use the <a href="https://open-meteo.com/">Open-Meteo</a> weather service instead, and send it the same rounded location. They also send it a request with no location to check whether the phone is online. Open-Meteo receives your device’s IP address. See <a href="https://open-meteo.com/en/terms#privacy">Open-Meteo’s privacy policy</a>.</p>
+  <p>With your permission, the app reads your location while it is open. It is used on the phone to measure your speed, which decides when warnings should be given. Your location is not stored or sent anywhere by version 1.1.2 or later.</p>
+  <p>Versions of the app before 1.1.2 also show local weather. They send your location, rounded to about 1 km, to the <a href="https://open-meteo.com/">Open-Meteo</a> weather service. They also send it a request with no location to check whether the phone is online. Open-Meteo receives your device’s IP address. See <a href="https://open-meteo.com/en/terms#privacy">Open-Meteo’s privacy policy</a>.</p>
   <p>If you decline location access, the app still works and tells you that speed is unavailable.</p>
 
   <h2>Motion sensors</h2>
@@ -88,7 +87,7 @@
   <p>Google’s use of this information is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
   <h2>Settings</h2>
-  <p>Your preferences, calibration values and the last weather forecast, with the approximate place it was for, are stored on your phone so the app works offline.</p>
+  <p>Your preferences and calibration values are stored on your phone. Versions before 1.1.2 also keep the last weather forecast, with the approximate place it was for; version 1.1.2 deletes it.</p>
 
   <h2>What we do not do</h2>
   <ul>
